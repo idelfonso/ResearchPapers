@@ -2,10 +2,6 @@
 
 Research papers by **Idelfonso Izquierdo-Marquez**.
 
-- [ORCID](https://orcid.org/0000-0002-9606-6033)
-- [DBLP](https://dblp.org/pid/135/5078.html)
-- [Google Scholar](https://scholar.google.com/citations?user=U1Zg7F0AAAAJ)
-
 ## Journal Papers
 
 ### 2015
@@ -52,3 +48,13 @@ Research papers by **Idelfonso Izquierdo-Marquez**.
 ## Conference Papers
 
 The conference papers are located in the [congress](congress/) folder.
+
+## Software
+
+- [covarray](https://github.com/idelfonso/covarray) — a covering array library that will contain most of the algorithms about covering arrays developed in the journal papers listed above.
+
+## Author Profiles
+
+- [ORCID](https://orcid.org/0000-0002-9606-6033)
+- [DBLP](https://dblp.org/pid/135/5078.html)
+- [Google Scholar](https://scholar.google.com/citations?user=U1Zg7F0AAAAJ)
